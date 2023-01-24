@@ -1,5 +1,8 @@
 Readings: Startup Sequences and BIOS
-Below you will find some reading materials and videos that support today’s topic and the upcoming lecture.
+**Ashanyah Israel**
+**1/24/23**
+
+REFLECTION: I am learning the rudimentary interworking of the computer from start which will allow me to be familiar how all works together, its purpose and use in application/ function as well as its location.
 
 Reading
 [HowToGeek What is BIOS, Learn Computer Science - What is BIOS](https://www.learncomputerscienceonline.com/bios/): Only read down to the end of the CMOS section.
