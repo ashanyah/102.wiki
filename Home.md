@@ -1,6 +1,11 @@
 Reading Assignment #2:
 Ashanyah Israel
-Build A Computer   
+
+why this topic matters as it relates to what you are studying in this module: helps me to get familiar with the names parts and look and use of each part essential to the build of a computer system also the lingo so I can talk my fellow cohorts
+
+
+Build A Computer    
+(sited sources: wiki/ google search definitions/ wiki how)
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 
 
@@ -42,4 +47,8 @@ Factors affecting the choice of a secondary storage device include:
 * Random Access Memory (RAM), also known as volatile memory. (SHORT TERM MEMORY/ disposable)
 * Storage: Solid State Drive (SSD) or Hard Disk Drive (HDD) (LONG TERM MEMORY/ long term - large storage)
 
+Summary:
+Although the computer seems basic at about 5 Ian parts used to make the unit, it is important to understand how each compliments each other and parameters one has to work depending on how the computer will be used and the contraints present such as size, budget, memory
+,campatabilities.
 
+ ## Things I want to know more about:  I'd like to be able to build a gaming computer more comforablity.  Increase my level of comfort around a computers interworking
