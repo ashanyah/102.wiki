@@ -32,6 +32,7 @@ Reasons to us Linux:
 3. fewer Security/ privacy issues
 4. community support (all trying to figure out and fix any bugs and issues) so therefore it very stable
 5. Increased software offerings in modern era
-6. Major market share
+6. Major market share(no need to adapt to a "new version" change because the keys/look of it do not really change too much 
 7. Highly relevant to cybersecurity career
-8. Related certification CompTIA Linux+
+8. Related certification CompTIA Linux+ (looks really good on a resume)
+
