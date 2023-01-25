@@ -28,3 +28,10 @@ WHY LINUX???
 Reasons to us Linux:
 
 1. Open-source (the source code is open and accessible and changeable) (free/ no pay) make copies and use it as I want
+2. Lightweight and less resource-intensive
+3. fewer Security/ privacy issues
+4. community support (all trying to figure out and fix any bugs and issues) so therefore it very stable
+5. Increased software offerings in modern era
+6. Major market share
+7. Highly relevant to cybersecurity career
+8. Related certification CompTIA Linux+
