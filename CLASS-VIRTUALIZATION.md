@@ -20,3 +20,5 @@ PfSense
 
 in stall WINDOWS PRO ON a virtual machine that I need to set up on LAB 05
 FRESH NEW NOT UPDGRADE
+
+once promoted to : DO NOT SET UP WITH A MICROSOFT ACCOUNT
